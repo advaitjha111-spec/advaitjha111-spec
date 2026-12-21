@@ -173,17 +173,18 @@ I’m building on my MERN experience and studying data structures and algorithms
   <img src="./assets/icons/postman.svg" alt="Postman" title="Postman" width="44" height="44">
 </p>
 
-## 🏆 GitHub Achievements
+## 🏆 Hackathon Achievements
 
-<p align="center">
-  <a href="https://github.com/advaitjha111-spec?achievement=yolo&amp;tab=achievements"><img src="./assets/badges/yolo.png" width="90" height="90" alt="YOLO achievement"><br><strong>YOLO</strong></a>
-</p>
+| Event | Result | Project |
+| --- | --- | --- |
+| DeerHack 2026 · Nepal | **International winner** | Team GOGGINS · A prototype for early warnings of glacial lake floods |
+| Zenesys Hackathon · India | **National first runner-up** | [Verix](https://github.com/advaitjha111-spec/RookieStaff-Zenesys) · Invoice verification for ERP systems |
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img width="100%" src="./assets/activity-light.svg" alt="GitHub contributions over the past year, active days and most contributions in a single day">
+  <img width="100%" src="./assets/activity-light.svg" alt="All-time contributions, longest streak and current streak with a one-year contribution calendar">
 </picture>
 
 <picture>

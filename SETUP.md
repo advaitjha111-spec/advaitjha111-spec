@@ -6,7 +6,7 @@ Run these commands from the repository root with Python 3.10+.
 - `python scripts/activity.py` uses the signed-in GitHub CLI to read the contribution calendar. Run this locally only with an account that can see public activity alone to avoid publishing private totals.
 - `python scripts/validate-readme.py` checks the image paths, SVG XML, asset budget and section counts.
 
-[Refresh GitHub activity](../../actions/workflows/activity.yml) runs daily at 01:23 UTC and supports manual runs. It uses the built-in repository token and actions/checkout v7.0.1 pinned to its commit. Only the two calendar files are staged. A failed query leaves the existing images in place. The scan highlights weeks without changing contribution counts. The last tile in the stats row shows the most contributions on one day.
+[Refresh GitHub activity](../../actions/workflows/activity.yml) runs daily at 01:23 UTC and supports manual runs. It uses the built-in repository token and actions/checkout v7.0.1 pinned to its commit. Only the two calendar files are staged. A failed query leaves the existing images in place. The scan highlights weeks without changing contribution counts. Totals and streaks cover the public contribution calendar since account creation. The heatmap covers the past year. A streak ending yesterday stays current until today ends.
 
 ## Social links
 
