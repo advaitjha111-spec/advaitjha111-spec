@@ -9,9 +9,11 @@
 
 <p align="center">
   <a href="https://github.com/advaitjha111-spec"><img src="./assets/badges/github.svg" height="32" alt="GitHub"></a>
-  <!-- <a href="mailto:YOUR_EMAIL"> --><img src="./assets/badges/email.svg" height="32" alt="Email"><!-- </a> -->
+  <a href="mailto:advaitjha111@gmail.com"><img src="./assets/badges/email.svg" height="32" alt="Email"></a>
   <!-- <a href="https://www.linkedin.com/in/YOUR_HANDLE/"> --><img src="./assets/badges/linkedin.svg" height="32" alt="LinkedIn"><!-- </a> -->
   <!-- <a href="https://leetcode.com/u/YOUR_HANDLE/"> --><img src="./assets/badges/leetcode.svg" height="32" alt="LeetCode"><!-- </a> -->
+  <!-- <a href="https://www.instagram.com/YOUR_HANDLE"> --><img src="./assets/badges/instagram.svg" height="32" alt="Instagram"><!-- </a> -->
+  <!-- <a href="https://devfolio.co/@YOUR_HANDLE"> --><img src="./assets/badges/devfolio.svg" height="32" alt="Devfolio"><!-- </a> -->
 </p>
 
 <p align="center">
