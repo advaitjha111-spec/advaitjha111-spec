@@ -10,14 +10,13 @@
 <p align="center">
   <a href="https://github.com/advaitjha111-spec"><img src="./assets/badges/github.svg" height="32" alt="GitHub"></a>
   <a href="mailto:advaitjha111@gmail.com"><img src="./assets/badges/email.svg" height="32" alt="Email"></a>
-  <!-- <a href="https://www.linkedin.com/in/YOUR_HANDLE/"> --><img src="./assets/badges/linkedin.svg" height="32" alt="LinkedIn"><!-- </a> -->
+  <a href="https://www.linkedin.com/in/advait-jha-b43426380/"><img src="./assets/badges/linkedin.svg" height="32" alt="LinkedIn"></a>
   <a href="https://leetcode.com/u/Advaitjha_08/"><img src="./assets/badges/leetcode.svg" height="32" alt="LeetCode"></a>
-  <!-- <a href="https://www.instagram.com/YOUR_HANDLE"> --><img src="./assets/badges/instagram.svg" height="32" alt="Instagram"><!-- </a> -->
+  <a href="https://www.instagram.com/advait_jha07"><img src="./assets/badges/instagram.svg" height="32" alt="Instagram"></a>
   <a href="https://devfolio.co/@advaitjha_07"><img src="./assets/badges/devfolio.svg" height="32" alt="Devfolio"></a>
 </p>
 
 <p align="center">
-  <a href="./assets/Advait-Jha-Resume.pdf"><strong>Résumé (PDF)</strong></a> &nbsp; · &nbsp;
   <img src="https://komarev.com/ghpvc/?username=advaitjha111-spec&amp;label=Profile%20views&amp;color=0969da&amp;style=flat" height="26" alt="Profile views">
 </p>
 
@@ -62,6 +61,8 @@ const advait = {
   ]
 };
 ```
+
+[View my résumé (PDF)](./assets/Advait-Jha-Resume.pdf)
 
 ### My Learning Roadmap
 

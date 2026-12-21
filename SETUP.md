@@ -10,4 +10,4 @@ Run these commands from the repository root with Python 3.10+.
 
 ## Social links
 
-In README.md, replace the two YOUR_HANDLE values with your public details. On each badge line remove the two pairs of HTML comment markers around the opening and closing anchor tags to enable the link. Leave the image tag in place.
+The social badges link directly to public profiles. LinkedIn and Instagram match [Devfolio](https://devfolio.co/@advaitjha_07). The résumé is linked under About Me.
