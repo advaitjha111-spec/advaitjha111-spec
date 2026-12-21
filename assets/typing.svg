@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 40" width="500" height="40"><title>Building agentic AI &amp; RAG platforms</title><style>text{font:600 22px monospace;fill:#00bfff}
+@media(prefers-color-scheme:light){text{fill:#0369a1}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes type0{0%{transform:translateX(0);animation-timing-function:steps(35)}8%,16%{transform:translateX(455px);animation-timing-function:steps(35)}20%,100%{transform:translateX(0)}}
+    .l0{transform:translateX(0);animation:type0 25s linear 0s infinite}
+    @keyframes show0{0%,19.99%{visibility:visible}20%,100%{visibility:hidden}}
+    .row0{visibility:hidden;animation:show0 25s linear 0s infinite}
+    @keyframes type1{0%{transform:translateX(0);animation-timing-function:steps(27)}8%,16%{transform:translateX(351px);animation-timing-function:steps(27)}20%,100%{transform:translateX(0)}}
+    .l1{transform:translateX(0);animation:type1 25s linear 5s infinite}
+    @keyframes show1{0%,19.99%{visibility:visible}20%,100%{visibility:hidden}}
+    .row1{visibility:hidden;animation:show1 25s linear 5s infinite}
+    @keyframes type2{0%{transform:translateX(0);animation-timing-function:steps(26)}8%,16%{transform:translateX(338px);animation-timing-function:steps(26)}20%,100%{transform:translateX(0)}}
+    .l2{transform:translateX(0);animation:type2 25s linear 10s infinite}
+    @keyframes show2{0%,19.99%{visibility:visible}20%,100%{visibility:hidden}}
+    .row2{visibility:hidden;animation:show2 25s linear 10s infinite}
+    @keyframes type3{0%{transform:translateX(0);animation-timing-function:steps(27)}8%,16%{transform:translateX(351px);animation-timing-function:steps(27)}20%,100%{transform:translateX(0)}}
+    .l3{transform:translateX(0);animation:type3 25s linear 15s infinite}
+    @keyframes show3{0%,19.99%{visibility:visible}20%,100%{visibility:hidden}}
+    .row3{visibility:hidden;animation:show3 25s linear 15s infinite}
+    @keyframes type4{0%{transform:translateX(0);animation-timing-function:steps(28)}8%,16%{transform:translateX(364px);animation-timing-function:steps(28)}20%,100%{transform:translateX(0)}}
+    .l4{transform:translateX(0);animation:type4 25s linear 20s infinite}
+    @keyframes show4{0%,19.99%{visibility:visible}20%,100%{visibility:hidden}}
+    .row4{visibility:hidden;animation:show4 25s linear 20s infinite}
+    }</style><g class="row0" visibility="visible" transform="translate(22.5 0)">
+    <clipPath id="c0"><rect class="l0" transform="translate(455)" x="-455" y="0" width="455" height="40"/></clipPath>
+    <text clip-path="url(#c0)" y="27" textLength="455" lengthAdjust="spacingAndGlyphs">Building agentic AI &amp; RAG platforms</text>
+    <g class="l0" transform="translate(455)"><rect class="cursor" width="2" y="7" height="24" fill="#00bfff"/></g></g><g class="row1" visibility="hidden" transform="translate(74.5 0)">
+    <clipPath id="c1"><rect class="l1" transform="translate(0)" x="-351" y="0" width="351" height="40"/></clipPath>
+    <text clip-path="url(#c1)" y="27" textLength="351" lengthAdjust="spacingAndGlyphs">Full-Stack Developer • MERN</text>
+    <g class="l1" transform="translate(0)"><rect class="cursor" width="2" y="7" height="24" fill="#00bfff"/></g></g><g class="row2" visibility="hidden" transform="translate(81.0 0)">
+    <clipPath id="c2"><rect class="l2" transform="translate(0)" x="-338" y="0" width="338" height="40"/></clipPath>
+    <text clip-path="url(#c2)" y="27" textLength="338" lengthAdjust="spacingAndGlyphs">Exploring Machine Learning</text>
+    <g class="l2" transform="translate(0)"><rect class="cursor" width="2" y="7" height="24" fill="#00bfff"/></g></g><g class="row3" visibility="hidden" transform="translate(74.5 0)">
+    <clipPath id="c3"><rect class="l3" transform="translate(0)" x="-351" y="0" width="351" height="40"/></clipPath>
+    <text clip-path="url(#c3)" y="27" textLength="351" lengthAdjust="spacingAndGlyphs">Solving DSA problems in C++</text>
+    <g class="l3" transform="translate(0)"><rect class="cursor" width="2" y="7" height="24" fill="#00bfff"/></g></g><g class="row4" visibility="hidden" transform="translate(68.0 0)">
+    <clipPath id="c4"><rect class="l4" transform="translate(0)" x="-364" y="0" width="364" height="40"/></clipPath>
+    <text clip-path="url(#c4)" y="27" textLength="364" lengthAdjust="spacingAndGlyphs">Building ideas at hackathons</text>
+    <g class="l4" transform="translate(0)"><rect class="cursor" width="2" y="7" height="24" fill="#00bfff"/></g></g></svg>

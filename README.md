@@ -1,4 +1,59 @@
-## My Learning Roadmap
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-static.svg">
+  <img width="100%" src="./assets/header.svg" alt="Advait Jha · AI &amp; ML • Full-Stack • Hackathon Builder">
+</picture>
+
+<p align="center">
+  <img src="./assets/typing.svg" width="500" alt="Building agentic AI and RAG platforms, MERN apps and hackathon projects">
+</p>
+
+<p align="center">
+  <a href="https://github.com/advaitjha111-spec"><img src="./assets/badges/github.svg" height="32" alt="GitHub"></a>
+</p>
+
+## ⚡ The Mindset
+
+<p align="center">
+  <img src="./assets/mindset/luffy.gif" width="100%" alt="Monkey D. Luffy walks between Kaido and Big Mom on the rooftop at Onigashima">
+</p>
+
+<p align="center">
+  <img src="./assets/mindset/luffy-name.svg" width="200" height="32" alt="Monkey D. Luffy">
+  <br>
+  <em>“As long as I live, there are infinite chances!”</em>
+</p>
+
+<!-- GIF credit: Tenor https://tenor.com/view/luffy-luffy-one-piece-one-piece-monkey-d-luffy-straw-hat-gif-25501921 -->
+
+## 💻 About Me
+
+```javascript
+const advait = {
+  name: "Advait Jha",
+  location: "Pune, India",
+  education: "B.Tech CSE (AI & ML)",
+
+  building: [
+    "Full-stack applications",
+    "AI agents",
+    "RAG systems"
+  ],
+
+  currentlyLearning: [
+    "Data Structures & Algorithms in C++",
+    "Machine Learning",
+    "System Design"
+  ],
+
+  interests: [
+    "Hackathons",
+    "Open Source",
+    "Applied AI"
+  ]
+};
+```
+
+### My Learning Roadmap
 
 I’m building on my MERN experience and studying data structures and algorithms in C++. Over the next two years, I want to learn how to train and deploy AI models and build interactive 3D experiences for the web.
 
@@ -78,16 +133,47 @@ I’m building on my MERN experience and studying data structures and algorithms
 
 </details>
 
-## The Mindset
+## 🚀 Featured Builds
+
+| Project | What it does | Focus |
+| --- | --- | --- |
+| [**Verix**](https://github.com/advaitjha111-spec/RookieStaff-Zenesys) | Extracts invoice data and flags duplicate records or totals that don’t add up. | Document intelligence |
+| [**Pratikriya**](https://github.com/advaitjha111-spec/Rookie-Staff--SIH) | Helps investigators examine suspicious emails and organize evidence offline. | Digital forensics |
+| [**DispatchZero**](https://github.com/advaitjha111-spec/Dispatch-zero) | Transcribes emergency calls and retrieves guidance for dispatchers in real time. | Voice AI and retrieval |
+
+## 🛠️ Tech Arsenal
 
 <p align="center">
-  <img src="./assets/mindset/luffy.gif" width="100%" alt="Monkey D. Luffy walks between Kaido and Big Mom on the rooftop at Onigashima">
+  <img src="./assets/icons/cplusplus.svg" alt="C++" title="C++" width="44" height="44">
+  <img src="./assets/icons/python.svg" alt="Python" title="Python" width="44" height="44">
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="44" height="44">
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="44" height="44">
+  <img src="./assets/icons/html5.svg" alt="HTML5" title="HTML5" width="44" height="44">
+  <img src="./assets/icons/css3.svg" alt="CSS3" title="CSS3" width="44" height="44">
+  <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44">
 </p>
 
 <p align="center">
-  <img src="./assets/mindset/luffy-name.svg" width="200" height="32" alt="Monkey D. Luffy">
-  <br>
-  <em>“As long as I live, there are infinite chances!”</em>
+  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
+  <img src="./assets/icons/express.svg" alt="Express" title="Express" width="44" height="44">
+  <img src="./assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="44" height="44">
+  <img src="./assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="44" height="44">
+  <img src="./assets/icons/azuresqldatabase.svg" alt="SQL" title="SQL" width="44" height="44">
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="44" height="44">
+  <img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
+  <img src="./assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="44" height="44">
+  <img src="./assets/icons/postman.svg" alt="Postman" title="Postman" width="44" height="44">
 </p>
 
-<!-- GIF credit: Tenor https://tenor.com/view/luffy-luffy-one-piece-one-piece-monkey-d-luffy-straw-hat-gif-25501921 -->
+## 📊 GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img width="100%" src="./assets/activity-light.svg" alt="GitHub contributions over the past year, active days and most contributions in a single day">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer-static.svg">
+  <img width="100%" src="./assets/footer.svg" alt="">
+</picture>
