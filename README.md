@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/advaitjha111-spec"><img src="./assets/badges/github.svg" height="32" alt="GitHub"></a>
+  <img src="https://komarev.com/ghpvc/?username=advaitjha111-spec&amp;label=Profile%20views&amp;color=0969da&amp;style=flat" height="26" alt="Profile views">
 </p>
 
 ## ⚡ The Mindset
