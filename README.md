@@ -21,7 +21,7 @@
   <img src="https://komarev.com/ghpvc/?username=advaitjha111-spec&amp;label=Profile%20views&amp;color=0969da&amp;style=flat" height="26" alt="Profile views">
 </p>
 
-## ⚡ The Mindset
+## Mindset
 
 <p align="center">
   <img src="./assets/mindset/luffy.gif" width="100%" alt="Monkey D. Luffy walks between Kaido and Big Mom on the rooftop at Onigashima">
