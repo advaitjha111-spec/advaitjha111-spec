@@ -10,4 +10,4 @@ Run these commands from the repository root with Python 3.10+.
 
 ## Social links
 
-The social badges link directly to public profiles. LinkedIn and Instagram match [Devfolio](https://devfolio.co/@advaitjha_07). The résumé is linked under About Me.
+The social badges link directly to public profiles. LinkedIn and Instagram match [Devfolio](https://devfolio.co/@advaitjha_07). The résumé is linked beside the profile views counter.

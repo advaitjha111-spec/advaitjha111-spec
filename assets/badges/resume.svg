@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="20" viewBox="0 0 99 20">
+  <title>View résumé (PDF)</title>
+  <linearGradient id="shine" x2="0" y2="100%">
+    <stop stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="edge"><rect width="99" height="20" rx="3"/></clipPath>
+  <g clip-path="url(#edge)">
+    <rect width="66" height="20" fill="#555"/>
+    <rect x="66" width="33" height="20" fill="#0969da"/>
+    <rect width="99" height="20" fill="url(#shine)"/>
+  </g>
+  <path d="M6 4.5h6l3 3v8H6z M12 5v3h3 M8 10.5h5 M8 13h4" stroke="#fff" fill="none"/>
+  <g fill="white" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" text-anchor="middle">
+    <text x="40" y="14">Résumé</text>
+    <text x="82.5" y="14">PDF</text>
+  </g>
+</svg>

@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="./assets/Advait-Jha-Resume.pdf"><img src="./assets/badges/resume.svg" height="26" alt="View résumé (PDF)"></a>&nbsp;
   <img src="https://komarev.com/ghpvc/?username=advaitjha111-spec&amp;label=Profile%20views&amp;color=0969da&amp;style=flat" height="26" alt="Profile views">
 </p>
 
@@ -61,8 +62,6 @@ const advait = {
   ]
 };
 ```
-
-[View my résumé (PDF)](./assets/Advait-Jha-Resume.pdf)
 
 ### My Learning Roadmap
 
