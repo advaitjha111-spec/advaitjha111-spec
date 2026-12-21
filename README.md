@@ -173,6 +173,12 @@ I’m building on my MERN experience and studying data structures and algorithms
   <img src="./assets/icons/postman.svg" alt="Postman" title="Postman" width="44" height="44">
 </p>
 
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <a href="https://github.com/advaitjha111-spec?achievement=yolo&amp;tab=achievements"><img src="./assets/badges/yolo.png" width="90" height="90" alt="YOLO achievement"><br><strong>YOLO</strong></a>
+</p>
+
 ## 📊 GitHub Stats
 
 <picture>
