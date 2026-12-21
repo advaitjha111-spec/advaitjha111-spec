@@ -10,7 +10,7 @@ for link in re.findall(r'(?:src|srcset)="([^"]+)"',readme):
 for path in Path("assets").rglob("*.svg"):
     root=ET.parse(path).getroot()
     assert not any(e.tag.endswith("}script") for e in root.iter()),path
-assert readme.count("<details>")==readme.count("</details>")==1
+assert readme.count("<details>")==readme.count("</details>")==7
 assert readme.count("| [**")==3
 assert "Ambition" not in readme
 assert sum(p.stat().st_size for p in Path("assets").rglob("*") if p.is_file())<8000000
