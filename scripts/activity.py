@@ -1,4 +1,5 @@
 """Render a GitHub contribution calendar without external Python packages."""
+from arcade import animate
 import subprocess
 import json
 from pathlib import Path
@@ -47,16 +48,14 @@ print("All-time contributions, longest streak, current streak:", total, longest,
 levels=["NONE","FIRST_QUARTILE","SECOND_QUARTILE","THIRD_QUARTILE","FOURTH_QUARTILE"]
 for theme in ("light","dark"):
     if theme=="dark":
-        palette=["#212830","#033a16","#196c2e","#2ea043","#56d364"]
+        palette=["#20334b","#206bb7","#00aaff","#00e4ed","#9affff"]
         fg,bg,line="#f0f6fc","#0d1117","#30363d"
     else:
-        palette=["#eff2f5","#aceebb","#4ac26b","#2da44e","#116329"]
+        palette=["#e5edf7","#9cdcff","#419fff","#1766d4","#123476"]
         fg,bg,line="#1f2328","#ffffff","#d1d9e0"
     stats=[(total,"Total contributions"),(duration(longest),"Longest streak"),(duration(current),"Current streak")]
     s=f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" font-family="Arial,sans-serif" fill="{fg}">
     <title>GitHub activity from {created} through {days[-1][1]['date']}</title>
-    <style>@keyframes scan{{0%,100%{{opacity:0}}5%,95%{{opacity:.7}}to{{transform:translateX(780px)}}}}
-    @media(prefers-reduced-motion:no-preference){{.scan{{animation:scan 14s linear infinite}}}}</style>
     <rect x="1" y="1" width="898" height="238" rx="14" fill="{bg}" stroke="{line}"/>"""
     for j,(value,label) in enumerate(stats):
         x=150+j*300
@@ -70,9 +69,10 @@ for theme in ("light","dark"):
             s+=f'<text x="{px}" y="89" font-size="13">{when:%b}</text>'
         color=palette[levels.index(d["contributionLevel"])]
         s+=f'<rect x="{px}" y="{97+15*d["weekday"]}" width="12" height="12" rx="2" fill="{color}"/>'
-    s+='<rect class="scan" x="57" y="95" width="14" height="106" rx="4" opacity="0" fill="none" stroke="#58a6ff" stroke-width="2"/>'
     s+=f'<text x="58" y="223" font-size="13">Through {when:%d %b %Y}</text><text x="700" y="223" font-size="13">Less</text>'
     for i,c in enumerate(palette):
         s+=f'<rect x="{736+16*i}" y="212" width="12" height="12" rx="2" fill="{c}"/>'
     s+='<text x="820" y="223" font-size="13">More</text></svg>'
-    Path(f"assets/activity-{theme}.svg").write_text(s+"\n", encoding="utf-8")
+    path = Path(f"assets/activity-{theme}.svg")
+    path.write_text(s+"\n", encoding="utf-8")
+    animate(path, palette)

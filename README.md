@@ -182,11 +182,11 @@ I’m building on my MERN experience and studying data structures and algorithms
 | DeerHack 2026 · Nepal | **International winner** | Team GOGGINS · A prototype for early warnings of glacial lake floods |
 | Zenesys Hackathon · India | **National first runner-up** | [Verix](https://github.com/advaitjha111-spec/RookieStaff-Zenesys) · Invoice verification for ERP systems |
 
-## 📊 GitHub Activity
+## 🕹️ GitHub Activity · Pixel Arcade
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img width="100%" src="./assets/activity-light.svg" alt="All-time contributions, longest streak and current streak with a one-year contribution calendar">
+  <img width="100%" src="./assets/activity-light.svg" alt="All-time contributions, longest streak and current streak with a pixel robot collecting active days on the yearly calendar">
 </picture>
 
 <picture>
