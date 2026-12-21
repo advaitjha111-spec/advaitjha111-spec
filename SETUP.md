@@ -9,3 +9,4 @@ Run these commands from the repository root with Python 3.10+.
 [Refresh GitHub activity](../../actions/workflows/activity.yml) runs daily at 01:23 UTC and supports manual runs. It uses the built-in repository token and actions/checkout v7.0.1 pinned to its commit. Only the two calendar files are staged. A failed query leaves the existing images in place. The scan highlights weeks without changing contribution counts. The last tile in the stats row shows the most contributions on one day.
 
 The GitHub badge is the only verified public contact. Add email, LinkedIn and LeetCode badges once the owner confirms public links. Keep future study topics under the roadmap and add icons when projects use those technologies.
+`python scripts/roadmap.py` rebuilds the desktop and mobile learning timelines from the local Devicon files. Edit the curriculum in README.md.
