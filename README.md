@@ -185,8 +185,8 @@ I’m building on my MERN experience and studying data structures and algorithms
 ## 🕹️ GitHub Activity · Pixel Arcade
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img width="100%" src="./assets/activity-light.svg" alt="All-time contributions, longest streak and current streak with a pixel robot collecting active days on the yearly calendar">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-arcade-dark.svg">
+  <img width="100%" src="./assets/pixel-arcade-light.svg" alt="All-time contributions, longest streak and current streak with a pixel robot collecting active days on the yearly calendar">
 </picture>
 
 <picture>

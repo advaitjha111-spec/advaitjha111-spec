@@ -73,6 +73,6 @@ for theme in ("light","dark"):
     for i,c in enumerate(palette):
         s+=f'<rect x="{736+16*i}" y="212" width="12" height="12" rx="2" fill="{c}"/>'
     s+='<text x="820" y="223" font-size="13">More</text></svg>'
-    path = Path(f"assets/activity-{theme}.svg")
+    path = Path(f"assets/pixel-arcade-{theme}.svg")
     path.write_text(s+"\n", encoding="utf-8")
     animate(path, palette)
