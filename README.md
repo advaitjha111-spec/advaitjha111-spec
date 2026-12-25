@@ -181,7 +181,7 @@ I’m building on my MERN experience and studying data structures and algorithms
 | Event | Result | Project |
 | --- | --- | --- |
 | DeerHack 2026 · Nepal | **Environment Track Winner** | [VajraWatch](https://devfolio.co/projects/vajrawatch-c3ec) · Team Goggins’ glacial lake flood warning prototype |
-| Zenesys Hackathon · India | **National first runner-up** | [Verix](https://github.com/advaitjha111-spec/RookieStaff-Zenesys) · Invoice verification for ERP systems |
+| Zenesys Hackathon · India | ** first runner-up** | [Verix](https://github.com/advaitjha111-spec/RookieStaff-Zenesys) · Invoice verification for ERP systems |
 
 ## LeetCode Statistics
 
